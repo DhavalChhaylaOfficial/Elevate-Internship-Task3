@@ -131,7 +131,8 @@ docker ps
 Expected Output:
 
 ```
-CONTAINER ID   IMAGE                          PORTS                    NAMES abcdef123456   dhaval26/nodejs-app\:latest     0.0.0.0:3000->3000/tcp   tf-nodejs-app
+CONTAINER ID   IMAGE                           PORTS                    NAMES
+abcdef123456   dhaval26/nodejs-app\:latest     0.0.0.0:3000->3000/tcp   tf-nodejs-app
 ````
 
 2. **View logs:**
