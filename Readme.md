@@ -29,7 +29,7 @@ This project demonstrates how to use **Terraform** with the **Docker provider** 
 ### 1. Clone the Repo
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
+git clone https://github.com/DhavalChhaylaOfficial/Elevate-Internship-Task3
 cd <your-repo>
 ```
 
@@ -125,19 +125,13 @@ Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
 ### D. Verify
 
 1. **List running containers:**
-   ```bash
-   ```
-
+```bash
 docker ps
+```
+Expected Output:
 
 ```
-
-   Expected:
-
-```
-
 CONTAINER ID   IMAGE                          PORTS                    NAMES abcdef123456   dhaval26/nodejs-app\:latest     0.0.0.0:3000->3000/tcp   tf-nodejs-app
-
 ````
 
 2. **View logs:**
@@ -175,11 +169,11 @@ Destroy complete! Resources: 2 destroyed.
 ## 🔍 Terraform State Management
 
 - **List resources**
-  ```bash
+  ``` bash
   terraform state list
   ```
 - **Inspect a resource**
-  ```bash
+  ``` bash
   terraform state show docker_container.nodejs_app
   ```
 
@@ -187,11 +181,8 @@ Destroy complete! Resources: 2 destroyed.
 
 ## 📖 Author & License
 
-- **Author**: Your Name
-- **GitHub**: [@your-username](https://github.com/your-username)
+- **Author**: Dhaval Chhayla
+- **GitHub**: [@DhavalChhaylaOfficial](https://github.com/DhavalChhaylaOfficial/)
 - **License**: MIT (see `LICENSE`)
 
 ---
-
-> 📌 **Tip:** Feel free to add screenshots, status badges, or environment variable examples to enrich your README!
-
